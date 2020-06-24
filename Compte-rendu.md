@@ -8,7 +8,7 @@ Au-delà d'une banale discussion sur le beau temps, le livreur est également ch
 
 L'issue de ce questionnaire permettra d'adapater le contenu du site avec des produits et des recettes qui sont en accords en accords avec le régime alimentaire de la personne âgée.
 
-Le fait de proposer des recettes en plus d'une interface pour faire les courses peut sembler peu "too much", mais elle s'inscrit dans une vraie démarche d'accompagnement, dans le cas où une personne âgée se voit forcée de revoir complètement son alimentation pour des soucis de santé (cholestérol, etc).
+Le fait de proposer des recettes en plus d'une interface pour faire les courses peut sembler un peu "too much", mais elle s'inscrit dans une vraie démarche d'accompagnement, dans le cas où une personne âgée se voit forcée de revoir complètement son alimentation pour des soucis de santé (cholestérol, etc).
 En effet, avec de tout nouveaux produits, il peut parfois être difficile de trouver des idées de recettes.
 
 **MonLocal** prévoit ce cas de figure, qui se trouve être un scénario réel dans la vie des personnes âgées.
