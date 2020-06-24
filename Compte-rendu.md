@@ -6,9 +6,7 @@ Le Proof Of Concept (POC) technique qui nous avons réalisé porte sur la partie
 
 # Implémentation technique
 
-<div align=center><img src="./react.png"></div>
-
-
+<div style="padding: 40px;" align=center><img src="./react.png"></div>
 
 Afin de coller au plus près de ce que donnerait notre application dans un environnement de production, nous avons fait le choix de réaliser notre POC technique à l’aide d’outils de développement web. Notre application se devant d’être hautement responsive l’utilisation depuis mobile ainsi qu’un ordinateur de bureau se doit d’être la plus intuitive possible. Nous avons donc fait le choix d’utiliser le framework de développement web *ReactJS*. Ce dernier permet en très peu de temps, de lancer une application rudimentaire avec les visuels conçus à partir de nos maquettes. Cet outil de développement nous permet aussi l’utilisation de nombreux de composant fonctionnels et visuels développé par l’ensemble de la communauté de développeur. 
 A travers **ReactJS**, nous nous sommes servis d’un paquet complémentaire nommé Redux.
@@ -46,4 +44,6 @@ Enfin un soin particulier a été apporté à la lisibilité des différents cha
 
 Lors de son arrivé sur l’application, l’utilisateur a deux choix qui s’offrent à lui. Il peut aller faire ses courses et naviguer entre les différentes échoppes ou bien consulter ses recettes.
 Cette dernière fonctionnalité n’a pas été intégré dans notre POC technique mais à terme l’utilisateur aura la possibilité de consulter des recettes en accord avec son régime alimentaire. Lors de sa première livraison, le livreur pourra poser une série de question à la personne âgée pour connaître ses problèmes alimentaires pour ensuite lui proposer des produits ainsi que des recettes en accords avec son régime alimentaire.
+
+<img style="box-shadow: 2px 2px 8px;" src="./menu_principal.png" align="center">
 
