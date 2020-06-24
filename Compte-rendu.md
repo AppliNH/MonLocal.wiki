@@ -1,6 +1,25 @@
+# MonLocal, c'est quoi ?
+
+Notre application web "MonLocal" a pour but de proposer aux personnes âgées un système simple et intuitif pour faire ses courses en ligne, parmis des produits locaux.
+Au-delà de l'application web en elle-même, le concept embarque une vision visant à répondre au mieux aux besoins et attentes du public visé.
+
+En plus d'assurer une livraison, le livreur constitue l'ambassadeur l'humain du système, et sera chargé de "faire la conversation" la personne âgée. 
+Au-delà d'une banale discussion sur le beau temps, le livreur est également chargé de poser une série de question à la personne âgée afin d'en apprendre plus sur d'éventuelles carences.
+
+L'issue de ce questionnaire permettra d'adapater le contenu du site avec des produits et des recettes qui sont en accords en accords avec le régime alimentaire de la personne âgée.
+
+Le fait de proposer des recettes en plus d'une interface pour faire les courses peut sembler peu "too much", mais elle s'inscrit dans une vraie démarche d'accompagnement, dans le cas où une personne âgée se voit forcée de revoir complètement son alimentation pour des soucis de santé (cholestérol, etc).
+En effet, avec de tout nouveaux produits, il peut parfois être difficile de trouver des idées de recettes.
+
+**MonLocal** prévoit ce cas de figure, qui se trouve être un scénario réel dans la vie des personnes âgées.
+La conception de cette application s'appuie sur des recherches que nous avons effectué au préalable, les voici : 
+- 1
+- 2
+- 3 
+
 # Préambule
 
-Afin de proposer une solution accessible par le plus grand nombre de personnes âgées, tout en tenant compte du matériel informatique qu'ils disposent, nous nous sommes orientés vers la conception d'une application web, hautement responsive, et proposant ainsi des interfaces adaptées en vue mobile et desktop.
+Afin de proposer une solution accessible par le plus grand nombre de personnes âgées tout en tenant compte du matériel informatique qu'ils disposent, nous nous sommes orientés vers la conception d'une application web, hautement responsive, proposant des interfaces adaptées en vue mobile et desktop.
 
 Le Proof Of Concept (POC) technique qui nous avons réalisé porte sur la partie “Faire ses courses” de l’application. Toute la gestion des recettes est restée au stade de maquettes
 
@@ -55,7 +74,6 @@ Lors de son arrivé sur l’application, l’utilisateur a deux choix qui s’of
 - Il peut aller faire ses courses en naviguant entre les différentes échoppes
 - ou bien consulter ses recettes. (non développé pour l'instant)
 
-Cette dernière fonctionnalité n’a pas été intégré dans notre POC technique mais à terme l’utilisateur aura la possibilité de consulter des recettes en accord avec son régime alimentaire. Lors de sa première livraison, le livreur pourra poser une série de question à la personne âgée afin d'en apprendre plus sur d'éventuelles carences, ce qui adaptera le contenu du site avec des produits ainsi que des recettes en accords avec son régime alimentaire.
-
+Cette dernière fonctionnalité n’a pas été intégré dans notre POC technique mais à terme l’utilisateur aura la possibilité de consulter des recettes en accord avec son régime alimentaire. 
 <img style="box-shadow: 2px 2px 8px;" src="./menu_principal.png" align="center">
 
