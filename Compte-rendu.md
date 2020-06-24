@@ -22,7 +22,9 @@ Ce travail supplémentaire était nécessaire pour mettre en lumière les diffé
 
 # Implémentation fonctionnelle
 
-Notre application s’adressant à des personnes âgées, nous avons fait le choix d’abandonner les codes UX et UI que les 10-30 ans connaissent. En effet, des composants visuels comme des barre de navigations ou bien encore des menu déroulant qui nous paraissent simple d'utilisation peuvent être source de stress et d'incompréhension pour une personne qui n'est pas familière avec ces codes.
+Notre application s’adressant à des personnes âgées, nous avons fait le choix d’abandonner les codes UX et UI que les 10-30 ans connaissent. 
+
+En effet, des composants visuels comme des barre de navigations ou bien encore des menu déroulant qui nous paraissent simple d'utilisation peuvent être source de stress et d'incompréhension pour une personne qui n'est pas familière avec ces codes.
 
 L’idée principale de notre implémentation a donc été de rendre la navigation comparable à ce que l’on retrouve lorsque l’on se promène dans un marché. Au lieu d’avoir à faire à des rayons d’un grand supermarché, les clients peuvent échanger avec une personne physique.
 
@@ -34,22 +36,26 @@ C’est ce que nous avons voulu retransmettre ici à l’aide d’une barre de n
 <img src="./menu.png" align="center" style="box-shadow: 2px 2px 8px;">
 
 
-De plus nous avons voulu faciliter la compréhension de l’interface en employant des termes engageant pour l’utilisateur. “Boucher” est remplacé par “Aller chez votre Boucher” qui donne au sens à l’action que l’on s'apprête à exécuter. L’utilisateur ne navigue plus entre des pages mais se promène dans le marché qu’il a l’habitude de fréquenter tous les mercredi matins.
+De plus nous avons voulu faciliter la compréhension de l’interface en employant des termes engageant pour l’utilisateur. “Boucher” est remplacé par “Aller chez votre Boucher” qui donne un sens plus "humain" à l’action que l’on s'apprête à exécuter. L’utilisateur ne navigue plus entre des pages mais se promène dans le marché qu’il a l’habitude de fréquenter tous les mercredis matin.
 
 
-Par ailleurs, toujours pour faciliter la compréhension de l’interface, un petit tutoriel est disponible au début de la navigation entre les différentes échoppes. Il permet d’expliquer les interactions possibles avec les principaux composants graphiques. 
+Par ailleurs, toujours dans une optique faciliter la compréhension de l’interface, un petit tutoriel est disponible avant de débuter la navigation entre les différentes échoppes. Il permet d’expliquer les interactions possibles avec les principaux composants graphiques. 
 
 <img style="box-shadow: 2px 2px 8px;" src="./aide.png" align="center">
 
 Cette page est indispensable pour que la personne âgée comprenne comment interagir avec une interface qu’elle n’a pas ou peu l’habitude l’habitude d’utiliser. Si jamais l’utilisateur ne comprends pas les informations affichées, il pourra cliquer sur “Non” pour être mis directement en relation avec un conseiller qui pourra l'aiguiller à travers cette interface.
 
-Enfin un soin particulier a été apporté à la lisibilité des différents champs textes. Les personnes âgées sont très souvent sujettes à une diminution de leur acuité visuelle. Les textes sont donc écrit avec une taille de police plus grande à ce que l’on peut trouver sur les sites de courses en ligne conventionnels. Les boutons arborent aussi la même couleur sur l’ensemble de l’application pour que l’utilisateur puisse s’y retrouver avec des codes visuels qui ne changent pas d’une fenêtre à l’autre.
+Enfin un soin particulier a été apporté à la lisibilité des différents champs et textes du fait que les personnes âgées soient très souvent sujettes à une diminution de leur acuité visuelle. Les textes sont donc écrits avec une taille de police plus grande à ce que l’on peut trouver sur les sites de courses en ligne conventionnels. Les boutons arborent aussi la même couleur sur l’ensemble de l’application pour que l’utilisateur puisse s’y retrouver avec des codes visuels qui ne changent pas d’une fenêtre à l’autre.
 
 
 # Utilisation
 
-Lors de son arrivé sur l’application, l’utilisateur a deux choix qui s’offrent à lui. Il peut aller faire ses courses et naviguer entre les différentes échoppes ou bien consulter ses recettes.
-Cette dernière fonctionnalité n’a pas été intégré dans notre POC technique mais à terme l’utilisateur aura la possibilité de consulter des recettes en accord avec son régime alimentaire. Lors de sa première livraison, le livreur pourra poser une série de question à la personne âgée pour connaître ses problèmes alimentaires pour ensuite lui proposer des produits ainsi que des recettes en accords avec son régime alimentaire.
+Lors de son arrivé sur l’application, l’utilisateur a deux choix qui s’offrent à lui : 
+
+- Il peut aller faire ses courses en naviguant entre les différentes échoppes
+- ou bien consulter ses recettes. (non développé pour l'instant)
+
+Cette dernière fonctionnalité n’a pas été intégré dans notre POC technique mais à terme l’utilisateur aura la possibilité de consulter des recettes en accord avec son régime alimentaire. Lors de sa première livraison, le livreur pourra poser une série de question à la personne âgée afin d'en apprendre plus sur d'éventuelles carences, ce qui adaptera le contenu du site avec des produits ainsi que des recettes en accords avec son régime alimentaire.
 
 <img style="box-shadow: 2px 2px 8px;" src="./menu_principal.png" align="center">
 
