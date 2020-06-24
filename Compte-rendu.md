@@ -142,4 +142,5 @@ Cette section vise à lister toutes les choses que nous aurions aimé faire, mai
 
 - Les cartes des produits ne sont pas toutes de la même taille et l'organisation du contenu à l'intérieur d'une carte n'est pas tout le temps la même.
 - La responsivité en vue mobile pourrait encore être améliorée/revue, toutefois nous avons fait de notre mieux pour avoir une interface intuitive et navigable quelque soit l'appareil utilisé.
-- Certains textes sont encore trop gros, trop petits, mais comme dit précédement nous avons du faire des choix pour que ce soit agréable à lire à la fois en vue desktop et mobile
+- Certains textes sont encore trop gros, trop petits, mais comme dit précédement nous avons du faire des choix pour que ce soit agréable à lire à la fois en vue desktop et mobile.
+- Déployée sur Netlify (https://monlocal.netlify.app/) les performances de rendu des images sont un peu décevantes
