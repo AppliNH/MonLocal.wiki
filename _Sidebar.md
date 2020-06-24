@@ -1,1 +1,2 @@
 [Implémentation technique](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#impl%C3%A9mentation-technique)
+[Implémentation fonctionnelle](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#impl%C3%A9mentation-fonctionnelle)
