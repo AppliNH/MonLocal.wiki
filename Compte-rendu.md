@@ -6,15 +6,20 @@ Le Proof Of Concept (POC) technique qui nous avons réalisé porte sur la partie
 
 # Implémentation technique
 
-<div  align=center><img src="./react.png"></div>
+<div align=center><img src="./react.png"></div>
+
+
 
 Afin de coller au plus près de ce que donnerait notre application dans un environnement de production, nous avons fait le choix de réaliser notre POC technique à l’aide d’outils de développement web. Notre application se devant d’être hautement responsive l’utilisation depuis mobile ainsi qu’un ordinateur de bureau se doit d’être la plus intuitive possible. Nous avons donc fait le choix d’utiliser le framework de développement web *ReactJS*. Ce dernier permet en très peu de temps, de lancer une application rudimentaire avec les visuels conçus à partir de nos maquettes. Cet outil de développement nous permet aussi l’utilisation de nombreux de composant fonctionnels et visuels développé par l’ensemble de la communauté de développeur. 
-A travers *ReactJS*, nous nous sommes servis d’un module complémentaire nommé Redux.
-Il nous permet de générer différents modèles et jeux de données nous permettant d’insérer des articles sans l’aide d’un backend ce qui réduit considérablement le temps de développement et nous permet de nous focaliser uniquement sur l’UI.
+A travers **ReactJS**, nous nous sommes servis d’un paquet complémentaire nommé Redux.
+
+Redux nous permet entre autres d'intéragir avec nos jeux de données à travers tous les écrans de l'application web. Ainsi, nous avons pu, en complément de nos travaux sur l'UI, développer des fonctionnalités d'ajout au panier, suppression du panier, calcul de prix etc.
+Ce travail supplémentaire était nécessaire pour mettre en lumière les différents parcours utilisateurs que propose le projet.
 
 # Implémentation fonctionnelle
 
-Notre application s’adressant à des personnes âgées, nous avons fait le choix d’abandonner les codes UX et UI que les 10-30 ans connaissent. En effet, des composants visuels comme des barre de navigations ou bien encore des menu déroulant qui nous paraissent simple d'utilisation peuvent être source de stress ainsi que d'incompréhension pour une personne qui ne serait pas familière avec ces codes.
+Notre application s’adressant à des personnes âgées, nous avons fait le choix d’abandonner les codes UX et UI que les 10-30 ans connaissent. En effet, des composants visuels comme des barre de navigations ou bien encore des menu déroulant qui nous paraissent simple d'utilisation peuvent être source de stress et d'incompréhension pour une personne qui n'est pas familière avec ces codes.
+
 L’idée principale de notre implémentation a donc été de rendre la navigation comparable à ce que l’on retrouve lorsque l’on se promène dans un marché. Au lieu d’avoir à faire à des rayons d’un grand supermarché, les clients peuvent échanger avec une personne physique.
 
 C’est ce que nous avons voulu retransmettre ici à l’aide d’une barre de navigation présente en haute de l’écran. Cette dernière a plusieurs vocation :
