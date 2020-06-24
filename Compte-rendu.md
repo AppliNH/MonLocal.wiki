@@ -8,11 +8,16 @@ Le Proof Of Concept (POC) technique qui nous avons réalisé porte sur la partie
 
 <div style="padding: 40px;" align=center><img src="./react.png"></div>
 
-Afin de coller au plus près de ce que donnerait notre application dans un environnement de production, nous avons fait le choix de réaliser notre POC technique à l’aide d’outils de développement web. Notre application se devant d’être hautement responsive l’utilisation depuis mobile ainsi qu’un ordinateur de bureau se doit d’être la plus intuitive possible. Nous avons donc fait le choix d’utiliser le framework de développement web *ReactJS*. Ce dernier permet en très peu de temps, de lancer une application rudimentaire avec les visuels conçus à partir de nos maquettes. Cet outil de développement nous permet aussi l’utilisation de nombreux de composant fonctionnels et visuels développé par l’ensemble de la communauté de développeur. 
-A travers **ReactJS**, nous nous sommes servis d’un paquet complémentaire nommé Redux.
+Afin de proposer une solution accessible par le plus grand nombre de personnes âgées, tout en tenant compte du matériel informatique qu'ils disposent, nous nous sommes orientés vers la conception d'une application web, hautement responsive, et proposant ainsi des interfaces adaptées en vue mobile et desktop.
 
-Redux nous permet entre autres d'intéragir avec nos jeux de données à travers tous les écrans de l'application web. Ainsi, nous avons pu, en complément de nos travaux sur l'UI, développer des fonctionnalités d'ajout au panier, suppression du panier, calcul de prix etc.
-Ce travail supplémentaire était nécessaire pour mettre en lumière les différents parcours utilisateurs que propose le projet.
+Par mesure de simplicité quant aux développements, nous avons décidé de nous tourner vers **ReactJS**, un framework web qui a fait ses preuves pour beaucoup d'applications web en production, et au sujet duquel il existe énormément de ressources. 
+
+Par son approche "web components" **ReactJS** nous a permis de lancer une application rudimentaire en s'appuyant sur les visuels que nous avions conçu dans notre maquettes, nous conduisant à rattacher chaque élément de notre maquette à un composant web.
+
+À **ReactJS**, nous avons également fait le choix de coupler un paquet complémentaire nommé **Redux**.
+
+**Redux** nous permet, entre autres, d'intéragir avec des données à travers tous les écrans de l'application web. Ainsi, nous avons pu, en complément de nos travaux sur l'UI, développer des fonctionnalités d'ajout au panier, suppression du panier, calcul de prix etc.
+Ce travail supplémentaire était nécessaire pour mettre en lumière les différents parcours utilisateurs que propose le projet, et aussi optimiser l'UI par endroits.
 
 # Implémentation fonctionnelle
 
