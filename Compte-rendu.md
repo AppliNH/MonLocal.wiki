@@ -42,3 +42,5 @@ Enfin un soin particulier a été apporté à la lisibilité des différents cha
 Lors de son arrivé sur l’application, l’utilisateur a deux choix qui s’offrent à lui. Il peut aller faire ses courses et naviguer entre les différentes échoppes ou bien consulter ses recettes.
 Cette dernière fonctionnalité n’a pas été intégré dans notre POC technique mais à terme l’utilisateur aura la possibilité de consulter des recettes en accord avec son régime alimentaire. Lors de sa première livraison, le livreur pourra poser une série de question à la personne âgée pour connaître ses problèmes alimentaires pour ensuite lui proposer des produits ainsi que des recettes en accords avec son régime alimentaire.
 
+<img style="box-shadow: 2px 2px 8px;" src="./menu_principal.png" align="center">
+
