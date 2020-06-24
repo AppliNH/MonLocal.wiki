@@ -74,6 +74,72 @@ Lors de son arrivé sur l’application, l’utilisateur a deux choix qui s’of
 - Il peut aller faire ses courses en naviguant entre les différentes échoppes
 - ou bien consulter ses recettes. (non développé pour l'instant)
 
-Cette dernière fonctionnalité n’a pas été intégré dans notre POC technique mais à terme l’utilisateur aura la possibilité de consulter des recettes en accord avec son régime alimentaire. 
 <img style="box-shadow: 2px 2px 8px;" src="./menu_principal.png" align="center">
 
+## Faire ses courses
+
+Comme dit précédemment, nous avons opté pour une navigation d'échoppe en échoppe, sur fonds de photos poissoniers, bouchers dans un but de rendre l'interface un peu + humaine.
+
+Sur chaque écran, les produits sont divisés en catégories afin d'optimiser la charge visuelle : ainsi la sélection d'une catégorie masque les produits n'appartenant pas à cette catégorie.
+
+
+
+### Ajout au panier
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" src="./poissonier.png" /></div>
+
+En cliquant sur un produit, l'utilisateur a la possiblité de choisir la quantité qu'il voudrait ajouter à son panier :
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" src="./balance.png" /></div>
+
+Nous avons également prévu le cas où l'utilisateur oublierait de renseigner la quantité. Nous l'alertons alors de son erreur : 
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" src="https://cdn.discordapp.com/attachments/512281879827972116/725358867084607529/unknown.png" /></div>
+
+Une fois ajouté à son panier, une petite notification reste à l'écran le temps de 2 secondes pour lui signaler que le produit a bien été ajouté au panier. Ce petit détail permet de renforcer le feedback utilisateur.
+
+
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" src="./ok.png" /></div>
+
+
+
+### Visualisation du panier
+
+L'utilisateur peut également accèder à son panier, avant de voir la quantité d'articles sélectionnés ainsi que le prix total.
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" src="./panier.png" /></div>
+
+D'ici, un clic sur le bouton "Suppimer" permet de faire apparaître un champ destiné à renseigner la quantité à supprimer :
+
+<div align="center"><img height=300 style="box-shadow: 2px 2px 8px;" src="https://cdn.discordapp.com/attachments/512281879827972116/725358504965308486/unknown.png" /></div>
+
+
+
+Cette approche plutôt qu'un bouton "-" supprimant à chaque fois une fois l'article permet d'apporter un plus grand contrôle à l'utilisateur.
+
+Là encore, s'il oublie de renseigner la quantité à supprimer il est alerté de son oubli, et une fois la suppression effectuée, une petite notification lui signale son action :
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" src="./nok.png" /></div>
+
+# La vue mobile
+
+L'un des gros avantages de l'application web MonLocal, est sa haute reponsivité.
+En effet, en plus de tendre vers une application qui s'adapte à la taille de l'écran, nous avons également fait en sorte de faire apparaître des éléments qui faciliterait encore plus une navigation sur mobile/tablette.
+
+Ainsi, lorsque l'écran se rétrécit en dessous de ce que nous considérons comme un ordinateur (la largeur devient inférieur à 768), la barre de navigation du haut disparaît pour laisser place à une barre de navigation ancrée au bas de l'écran, favorisant la proximité avec le pouce.
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" height=520 src="https://cdn.discordapp.com/attachments/512281879827972116/725355843612180600/unknown.png" /></div>
+
+## Faire ses courses
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" height=520 src="https://cdn.discordapp.com/attachments/512281879827972116/725356427782258799/unknown.png" /></div>
+
+Sur l'écran des échoppes, nous avons volontairement placé la liste des produits ancrée à droite. En effet, la proximité avec le pouce (pour un droitier) est là aussi optimale.
+
+# Problèmes rencontrés
+Cette section vise à lister toutes les choses que nous aurions aimé faire, mais que nous n'avons pas réussi à accomplir (sur le plan technique), ainsi que certains résultats dont nous ne sommes pas satisfaits :
+
+- Les cartes des produits ne sont pas toutes de la même taille et l'organisation du contenu à l'intérieur d'une carte n'est pas tout le temps la même.
+- La responsivité en vue mobile pourrait encore être améliorée/revue, toutefois nous avons fait de notre mieux pour avoir une interface intuitive et navigable quelque soit l'appareil utilisé.
+- Certains textes sont encore trop gros, trop petits, mais comme dit précédement nous avons du faire des choix pour que ce soit agréable à lire à la fois en vue desktop et mobile
