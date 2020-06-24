@@ -78,7 +78,7 @@ Lors de son arrivé sur l’application, l’utilisateur a deux choix qui s’of
 
 ## Faire ses courses
 
-Comme dit précédemment, nous avons opté pour une navigation d'échoppe en échoppe, sur fonds de photos poissoniers, bouchers dans un but de rendre l'interface un peu + humaine.
+Comme dit précédemment, nous avons opté pour une navigation d'échoppe en échoppe, sur fonds de photos poissoniers et bouchers, dans un but de rendre l'interface un peu plus humaine.
 
 Sur chaque écran, les produits sont divisés en catégories afin d'optimiser la charge visuelle : ainsi la sélection d'une catégorie masque les produits n'appartenant pas à cette catégorie.
 
