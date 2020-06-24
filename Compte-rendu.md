@@ -6,7 +6,7 @@ Le Proof Of Concept (POC) technique qui nous avons réalisé porte sur la partie
 
 # Implémentation technique
 
-<div align=center><img src="./react.png"></div>
+<div  align=center><img src="./react.png"></div>
 
 Afin de coller au plus près de ce que donnerait notre application dans un environnement de production, nous avons fait le choix de réaliser notre POC technique à l’aide d’outils de développement web. Notre application se devant d’être hautement responsive l’utilisation depuis mobile ainsi qu’un ordinateur de bureau se doit d’être la plus intuitive possible. Nous avons donc fait le choix d’utiliser le framework de développement web *ReactJS*. Ce dernier permet en très peu de temps, de lancer une application rudimentaire avec les visuels conçus à partir de nos maquettes. Cet outil de développement nous permet aussi l’utilisation de nombreux de composant fonctionnels et visuels développé par l’ensemble de la communauté de développeur. 
 A travers *ReactJS*, nous nous sommes servis d’un module complémentaire nommé Redux.
@@ -22,7 +22,7 @@ C’est ce que nous avons voulu retransmettre ici à l’aide d’une barre de n
 - Revenir à l’échoppe précédente.
 - Aller à la prochaine echoppe.
 
-<img src="./menu.png" align="center">
+<img src="./menu.png" align="center" style="box-shadow: 2px 2px 8px;">
 
 
 De plus nous avons voulu faciliter la compréhension de l’interface en employant des termes engageant pour l’utilisateur. “Boucher” est remplacé par “Aller chez votre Boucher” qui donne au sens à l’action que l’on s'apprête à exécuter. L’utilisateur ne navigue plus entre des pages mais se promène dans le marché qu’il a l’habitude de fréquenter tous les mercredi matins.
@@ -30,7 +30,7 @@ De plus nous avons voulu faciliter la compréhension de l’interface en employa
 
 Par ailleurs, toujours pour faciliter la compréhension de l’interface, un petit tutoriel est disponible au début de la navigation entre les différentes échoppes. Il permet d’expliquer les interactions possibles avec les principaux composants graphiques. 
 
-<img src="./aide.png" align="center">
+<img style="box-shadow: 2px 2px 8px;" src="./aide.png" align="center">
 
 Cette page est indispensable pour que la personne âgée comprenne comment interagir avec une interface qu’elle n’a pas ou peu l’habitude l’habitude d’utiliser. Si jamais l’utilisateur ne comprends pas les informations affichées, il pourra cliquer sur “Non” pour être mis directement en relation avec un conseiller qui pourra l'aiguiller à travers cette interface.
 
