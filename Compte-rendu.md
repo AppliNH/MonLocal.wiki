@@ -1,5 +1,7 @@
 # Préambule
-	
+
+Afin de proposer une solution accessible par le plus grand nombre de personnes âgées, tout en tenant compte du matériel informatique qu'ils disposent, nous nous sommes orientés vers la conception d'une application web, hautement responsive, et proposant ainsi des interfaces adaptées en vue mobile et desktop.
+
 Le Proof Of Concept (POC) technique qui nous avons réalisé porte sur la partie “Faire ses courses” de l’application. Toute la gestion des recettes est restée au stade de maquettes
 
 *[Consulter la maquette](https://xd.adobe.com/view/b7600a44-68e6-4556-965f-1f0ae13946b3-e233/?fullscreen&hints=off)*
@@ -8,11 +10,10 @@ Le Proof Of Concept (POC) technique qui nous avons réalisé porte sur la partie
 
 <div style="padding: 40px;" align=center><img src="./react.png"></div>
 
-Afin de proposer une solution accessible par le plus grand nombre de personnes âgées, tout en tenant compte du matériel informatique qu'ils disposent, nous nous sommes orientés vers la conception d'une application web, hautement responsive, et proposant ainsi des interfaces adaptées en vue mobile et desktop.
 
 Par mesure de simplicité quant aux développements, nous avons décidé de nous tourner vers **ReactJS**, un framework web qui a fait ses preuves pour beaucoup d'applications web en production, et au sujet duquel il existe énormément de ressources. 
 
-Par son approche "web components" **ReactJS** nous a permis de lancer une application rudimentaire en s'appuyant sur les visuels que nous avions conçu dans notre maquettes, nous conduisant à rattacher chaque élément de notre maquette à un composant web.
+À travers son approche "web components", **ReactJS** nous a permis de lancer une application rudimentaire en s'appuyant sur les visuels que nous avions conçu dans notre maquette, nous permettant ainsi d'associer (par la pensée) chaque élément de notre maquette à un web component.
 
 À **ReactJS**, nous avons également fait le choix de coupler un paquet complémentaire nommé **Redux**.
 
