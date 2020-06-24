@@ -6,7 +6,7 @@ Le Proof Of Concept (POC) technique qui nous avons réalisé porte sur la partie
 
 # Implémentation technique
 
-<div  align=center><img src="./react.png"></div>
+<div style="padding: 40px;" align=center><img src="./react.png"></div>
 
 Afin de coller au plus près de ce que donnerait notre application dans un environnement de production, nous avons fait le choix de réaliser notre POC technique à l’aide d’outils de développement web. Notre application se devant d’être hautement responsive l’utilisation depuis mobile ainsi qu’un ordinateur de bureau se doit d’être la plus intuitive possible. Nous avons donc fait le choix d’utiliser le framework de développement web *ReactJS*. Ce dernier permet en très peu de temps, de lancer une application rudimentaire avec les visuels conçus à partir de nos maquettes. Cet outil de développement nous permet aussi l’utilisation de nombreux de composant fonctionnels et visuels développé par l’ensemble de la communauté de développeur. 
 A travers *ReactJS*, nous nous sommes servis d’un module complémentaire nommé Redux.
