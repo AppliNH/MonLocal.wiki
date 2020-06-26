@@ -13,9 +13,10 @@ En effet, avec de tout nouveaux produits, il peut parfois être difficile de tro
 
 **MonLocal** prévoit ce cas de figure, qui se trouve être un scénario réel dans la vie des personnes âgées.
 La conception de cette application s'appuie sur des recherches que nous avons effectué au préalable, les voici : 
-- 1
-- 2
-- 3 
+- [Planche de présentaion de la cible](https://docs.google.com/presentation/d/13RwtNnVRF52afb9lwqFqAODVtm_nuRmUZrAqsmTRGL8/edit?usp=sharing)
+- [Planche de présentation des applications existantes](https://docs.google.com/presentation/d/1oD_Ikb3xgElzp3eAkNCSdJXz2AetMgaOIJFBAX9X2Xo/edit?usp=sharing)
+- [Parcours UX](https://docs.google.com/presentation/d/1o1Wy0upsbkvHkcGQMqqI29vCXQJiMdd6ZPNibMfLnS0/edit?usp=sharing)
+- [Présentation de l'interface](https://xd.adobe.com/view/b7600a44-68e6-4556-965f-1f0ae13946b3-e233/?fullscreen&hints=off)
 
 # Préambule
 
@@ -23,7 +24,6 @@ Afin de proposer une solution accessible par le plus grand nombre de personnes �
 
 Le Proof Of Concept (POC) technique qui nous avons réalisé porte sur la partie “Faire ses courses” de l’application. Toute la gestion des recettes est restée au stade de maquettes
 
-*[Consulter la maquette](https://xd.adobe.com/view/b7600a44-68e6-4556-965f-1f0ae13946b3-e233/?fullscreen&hints=off)*
 
 # Implémentation technique
 
@@ -144,4 +144,5 @@ Cette section vise à lister toutes les choses que nous aurions aimé faire, mai
 
 - Les cartes des produits ne sont pas toutes de la même taille et l'organisation du contenu à l'intérieur d'une carte n'est pas tout le temps la même.
 - La responsivité en vue mobile pourrait encore être améliorée/revue, toutefois nous avons fait de notre mieux pour avoir une interface intuitive et navigable quelque soit l'appareil utilisé.
-- Certains textes sont encore trop gros, trop petits, mais comme dit précédement nous avons du faire des choix pour que ce soit agréable à lire à la fois en vue desktop et mobile
+- Certains textes sont encore trop gros, trop petits, mais comme dit précédement nous avons du faire des choix pour que ce soit agréable à lire à la fois en vue desktop et mobile.
+- Déployée sur Netlify (https://monlocal.netlify.app/) les performances de rendu des images sont un peu décevantes
