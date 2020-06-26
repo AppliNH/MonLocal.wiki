@@ -16,7 +16,8 @@ La conception de cette application s'appuie sur des recherches que nous avons ef
 - [Planche de présentaion de la cible](https://docs.google.com/presentation/d/13RwtNnVRF52afb9lwqFqAODVtm_nuRmUZrAqsmTRGL8/edit?usp=sharing)
 - [Planche de présentation des applications existantes](https://docs.google.com/presentation/d/1oD_Ikb3xgElzp3eAkNCSdJXz2AetMgaOIJFBAX9X2Xo/edit?usp=sharing)
 - [Parcours UX](https://docs.google.com/presentation/d/1o1Wy0upsbkvHkcGQMqqI29vCXQJiMdd6ZPNibMfLnS0/edit?usp=sharing)
-- [Présentation de l'interface](https://xd.adobe.com/view/b7600a44-68e6-4556-965f-1f0ae13946b3-e233/?fullscreen&hints=off)
+- [Maquette de l'interface](https://xd.adobe.com/view/b7600a44-68e6-4556-965f-1f0ae13946b3-e233/?fullscreen&hints=off)
+- [Scénario d'utilisation](https://docs.google.com/presentation/d/1CgyKnyVV1WR-48dyssACOnFQIJbnddu8TGleKe8hw9Q/edit?usp=sharing)
 
 # Préambule
 
