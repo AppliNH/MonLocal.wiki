@@ -2,4 +2,5 @@
 2. [Implémentation technique](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#impl%C3%A9mentation-technique)
 3. [Implémentation fonctionnelle](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#impl%C3%A9mentation-fonctionnelle)
 4. [Utilisation](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#utilisation)
-5. [La vue mobile](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#la%20vue%20mobile)
+5. [La vue mobile](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#la-vue-mobile)
+6. [Problèmes rencontrés](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#probl%C3%A8mes-rencontr%C3%A9s)
