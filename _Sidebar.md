@@ -1,3 +1,5 @@
 1. [MonLocal c'est quoi ?](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#monlocal-cest-quoi-)
 2. [Implémentation technique](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#impl%C3%A9mentation-technique)
 3. [Implémentation fonctionnelle](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#impl%C3%A9mentation-fonctionnelle)
+4. [Utilisation](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#utilisation)
+5. [La vue mobile](https://github.com/AppliNH/MonLocal/wiki/Compte-rendu#la%20vue%20mobile)
