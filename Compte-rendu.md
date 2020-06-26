@@ -39,7 +39,7 @@ Par mesure de simplicité quant aux développements, nous avons décidé de nous
 **Redux** nous permet, entre autres, d'intéragir avec des données à travers tous les écrans de l'application web. Ainsi, nous avons pu, en complément de nos travaux sur l'UI, développer des fonctionnalités d'ajout au panier, suppression du panier, calcul de prix etc.
 Ce travail supplémentaire était nécessaire pour mettre en lumière les différents parcours utilisateurs que propose le projet, et aussi optimiser l'UI par endroits.
 
-**ReactJS** nous a également permis de transformer notre application web en PWA (Progressive Web App) : une version installable de MonLocal sur n'importe quel appareil comme une vraie application native, facilitant ainsi l'accès aux services.
+**ReactJS** nous a également permis de transformer notre application web en PWA (Progressive Web App) : une version installable de MonLocal sur n'importe quel appareil (PC, Mac, Mobile, Tablette) comme une vraie application native, facilitant ainsi l'accès aux services.
 
 # Implémentation fonctionnelle
 
