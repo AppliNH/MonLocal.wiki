@@ -69,6 +69,11 @@ Cette page est indispensable pour que la personne âgée comprenne comment inter
 
 Enfin un soin particulier a été apporté à la lisibilité des différents champs et textes du fait que les personnes âgées soient très souvent sujettes à une diminution de leur acuité visuelle. Les textes sont donc écrits avec une taille de police plus grande à ce que l’on peut trouver sur les sites de courses en ligne conventionnels. Les boutons arborent aussi la même couleur sur l’ensemble de l’application pour que l’utilisateur puisse s’y retrouver avec des codes visuels qui ne changent pas d’une fenêtre à l’autre.
 
+Plus récemment, nous avons rajouté cette petite explication pour que la personne âgée comprenne comment parcourir la liste des articles.
+
+<img style="box-shadow: 2px 2px 8px;" src="https://media.discordapp.net/attachments/727061189401772054/728258760727855134/unknown.png" align="center">
+
+
 
 # Utilisation
 
@@ -124,6 +129,30 @@ Cette approche plutôt qu'un bouton "-" supprimant à chaque fois une fois l'art
 Là encore, s'il oublie de renseigner la quantité à supprimer il est alerté de son oubli, et une fois la suppression effectuée, une petite notification lui signale son action :
 
 <div align="center"><img style="box-shadow: 2px 2px 8px;" src="./nok.png" /></div>
+
+### Validation de commande / Paiement
+
+Après avoir être passé par toutes les échoppes, l'utilisateur a accès à un bouton "Payer".
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" src="https://media.discordapp.net/attachments/727061189401772054/728255869518872677/unknown.png?width=2160&height=139" /></div>
+
+
+Il accède alors à une première interface qui lui permet de valider son panier.
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" src="https://media.discordapp.net/attachments/727061189401772054/728256501894086797/unknown.png?width=2132&height=1048" /></div>
+
+Une fois validé, l'utilisateur termine son parcours en renseignant son adresse pour la livraison. Étant donné que les utilisateurs visés sont des personnes âgées, nous avons voulu privilégier un paiement à la réception.
+
+<div align="center"><img style="box-shadow: 2px 2px 8px;" src="https://media.discordapp.net/attachments/727061189401772054/728258015647760514/unknown.png?width=1982&height=1048" /></div>
+
+
+En effet, il peut être compliqué pour une personne âgée de devoir rentrer toutes ses informations bancaires sur une interface pour deux raisons :
+- Il ya énormément d'informations, souvent des chiffres écrits en petits.
+- Peu de personnes âgées accordent assez de confiance pour rentrer leurs coordonnées bancaires.
+
+En proposant un paiement à la livraison, nous réduisons donc la densité informationnelle de l'interface puisque nous nous affranchissons d'un formulaire pour carte bancaire.
+
+Sur l'ensemble de ce processus de validation de commande, nous avons prêté une attention particulière à la densité informationnelle. En effet, nous aurions pu représenter le récapitulatif du panier et le formulaire d'adresse sur la même page, mais nous avons justement voulu diluer ces deux modules pour optimiser la densité informationnelle de notre interface.
 
 # La vue mobile
 
