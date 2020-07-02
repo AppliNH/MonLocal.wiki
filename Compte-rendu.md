@@ -18,6 +18,7 @@ La conception de cette application s'appuie sur des recherches que nous avons ef
 - [Parcours UX](https://docs.google.com/presentation/d/1o1Wy0upsbkvHkcGQMqqI29vCXQJiMdd6ZPNibMfLnS0/edit?usp=sharing)
 - [Maquette de l'interface](https://xd.adobe.com/view/b7600a44-68e6-4556-965f-1f0ae13946b3-e233/?fullscreen&hints=off)
 - [Scénario d'utilisation](https://docs.google.com/presentation/d/1CgyKnyVV1WR-48dyssACOnFQIJbnddu8TGleKe8hw9Q/edit?usp=sharing)
+- [Notre POC technique déployé ici](https://monlocal.netlify.app)
 
 # Préambule
 
