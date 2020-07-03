@@ -43,6 +43,9 @@ Ce travail supplémentaire était nécessaire pour mettre en lumière les diffé
 
 **ReactJS** nous a également permis de transformer notre application web en PWA (Progressive Web App) : une version installable de MonLocal sur n'importe quel appareil (PC, Mac, Mobile, Tablette) comme une vraie application native, facilitant ainsi l'accès aux services.
 
+Plus en détail, nous avons choisi d'utiliser du TSX plutôt que du JSX pour l'écriture de l'app. Le TSX est simplement du TypeScript couplé à la librairie React, permettant d'obtenir une application robuste et de profiter d'une codeBase que l'on peut statiquement ou dynamiquement typer (là où le JS est uniquement dynamiquement typé).
+Dans nos développements, nous avons largement utilisé une approche statiquement typé, ce qui permet à l'application d'éviter de tomber dans des cas où la donnée à traiter n'est pas du type attendu.
+
 # Implémentation fonctionnelle
 
 Notre application s’adressant à des personnes âgées, nous avons fait le choix d’abandonner les codes UX et UI que les 10-30 ans connaissent. 
